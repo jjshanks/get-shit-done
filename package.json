@@ -27,6 +27,6 @@
     "url": "git+https://github.com/glittercowboy/get-shit-done.git"
   },
   "engines": {
-    "node": ">=16.7.0"
+    "node": ">=18.0.0"
   }
 }
